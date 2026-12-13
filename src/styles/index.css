@@ -58,7 +58,7 @@ input, textarea { caret-color: var(--accent); accent-color: var(--accent); }
 .btn--primary { background: var(--accent); color: #fff; }
 .btn--primary:not(:disabled):hover { background: var(--accent-hover); }
 .btn--danger { background: var(--danger); color: #fff; }
-.btn--ghost { background: var(--surface); border-color: var(--line); }
+.btn--ghost { background: var(--surface); border-color: var(--line); color: var(--ink); }
 .btn--ghost:hover { border-color: #b9b9bf; }
 .icon-btn {
   display: grid; place-items: center; width: 34px; height: 34px; flex: none;
