@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "contacts": [
+    {"id":"c01","name":"Andrea Quintero","phone":"310 555 0101","email":"andrea.quintero@example.com","group":"Estudio","role":"Compañera de Desarrollo Web","city":"Ocaña","notes":"Tiene los apuntes de asincronía.","favorite":true},
+    {"id":"c02","name":"Brayan Santiago","phone":"311 555 0102","email":"brayan.santiago@example.com","group":"Amigos","role":"Parcero del colegio","city":"Cúcuta","notes":"Juega los domingos en la cancha.","favorite":false},
+    {"id":"c03","name":"Camila Pacheco","phone":"312 555 0103","email":"camila.pacheco@example.com","group":"Trabajo","role":"Diseñadora","city":"Bucaramanga","notes":"Entrega los logos los viernes.","favorite":false},
+    {"id":"c04","name":"Carlos Arévalo","phone":"313 555 0104","email":"carlos.arevalo@example.com","group":"Familia","role":"Tío","city":"Ábrego","notes":"Cumple el 14 de marzo.","favorite":false},
+    {"id":"c05","name":"Daniela Ortiz","phone":"314 555 0105","email":"daniela.ortiz@example.com","group":"Estudio","role":"Monitora de Sistemas Operativos","city":"Ocaña","notes":"Asesorías los martes.","favorite":true},
+    {"id":"c06","name":"Esteban Vergel","phone":"315 555 0106","email":"esteban.vergel@example.com","group":"Amigos","role":"Baterista","city":"Convención","notes":"","favorite":false},
+    {"id":"c07","name":"Felipe Torrado","phone":"316 555 0107","email":"felipe.torrado@example.com","group":"Trabajo","role":"Técnico de redes","city":"Aguachica","notes":"Instala fibra y cámaras.","favorite":false},
+    {"id":"c08","name":"Gabriela Sanguino","phone":"317 555 0108","email":"gabriela.sanguino@example.com","group":"Familia","role":"Prima","city":"Medellín","notes":"","favorite":true},
+    {"id":"c09","name":"Héctor Bayona","phone":"318 555 0109","email":"","group":"Trabajo","role":"Proveedor","city":"Ocaña","notes":"Solo responde llamadas.","favorite":false},
+    {"id":"c10","name":"Isabella Claro","phone":"319 555 0110","email":"isabella.claro@example.com","group":"Amigos","role":"Fotógrafa","city":"Bogotá","notes":"Hizo las fotos de grado.","favorite":false},
+    {"id":"c11","name":"Juan Pablo Navarro","phone":"320 555 0111","email":"jp.navarro@example.com","group":"Estudio","role":"Equipo de proyecto","city":"Ocaña","notes":"Maneja la base de datos.","favorite":false},
+    {"id":"c12","name":"Karen Jácome","phone":"321 555 0112","email":"karen.jacome@example.com","group":"Trabajo","role":"Contadora","city":"Cúcuta","notes":"","favorite":false},
+    {"id":"c13","name":"Luis Ángel Duarte","phone":"300 555 0113","email":"luis.duarte@example.com","group":"Amigos","role":"Mecánico de motos","city":"Río de Oro","notes":"Preguntar por el repuesto.","favorite":false},
+    {"id":"c14","name":"Mariana Lázaro","phone":"301 555 0114","email":"mariana.lazaro@example.com","group":"Familia","role":"Hermana","city":"Ocaña","notes":"","favorite":true},
+    {"id":"c15","name":"Nicolás Peñaranda","phone":"302 555 0115","email":"nico.penaranda@example.com","group":"Estudio","role":"Semillero de software","city":"Pamplona","notes":"","favorite":false},
+    {"id":"c16","name":"Paola Carrascal","phone":"304 555 0116","email":"paola.carrascal@example.com","group":"Trabajo","role":"Gerente del local","city":"Ocaña","notes":"Reunión de inventario cada quincena.","favorite":false},
+    {"id":"c17","name":"Santiago Lobo","phone":"305 555 0117","email":"santiago.lobo@example.com","group":"Amigos","role":"Vecino","city":"Ocaña","notes":"Guarda una copia de las llaves.","favorite":false},
+    {"id":"c18","name":"Valentina Rincón","phone":"323 555 0118","email":"valentina.rincon@example.com","group":"Estudio","role":"Representante del grupo","city":"Ocaña","notes":"Envía las fechas de parciales.","favorite":true}
+  ]
+}
