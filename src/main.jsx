@@ -1,6 +1,7 @@
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
-import '@fontsource-variable/figtree';
+import '@fontsource-variable/inter';
+import '@fontsource/anton';
 import './styles/index.css';
 import App from './App.jsx';
 

@@ -1,25 +1,22 @@
 # DESIGN.md — Parche
 
-Mundo visual: la chiva colombiana (tablas pintadas, geometría, colores plenos). Modo: aplicación de trabajo.
+Galería monocroma, basada en la referencia Nike de la skill `web-design-references`. Modo: aplicación de trabajo.
 
 ## Color
 | Token | Valor | Uso |
 |---|---|---|
-| --cobalt | #1b2fa0 | barra lateral, acción principal |
-| --sun | #ffc31f | encabezado, resaltado |
-| --red | #d63221 | borrar, errores, foco |
-| --green | #0b7a55 | WhatsApp |
-| --ink | #10163f | texto |
-| --ground | #eaeefd | fondo |
+| --ink | #111111 | texto, botones, bloques oscuros |
+| --ink-soft | #707072 | texto secundario |
+| --paper | #ffffff | fondo |
+| --mist | #f5f5f5 | buscador, etiquetas, fichas |
+| --concrete | #e5e5e5 | líneas y fichas |
+| --danger | #b3261e | solo errores (excepción funcional a la paleta) |
 
 ## Tipografía
-Bricolage Grotesque (títulos) y Figtree (texto), servidas desde el proyecto.
+Anton (titulares e iniciales, sustituto de Futura) e Inter (texto), pesos 400 y 500, servidas desde el proyecto.
 
 ## Formas
-Tarjetas de 18px, diálogos de 24px, botones píldora. Sombra suave desplazada.
+Botones píldora de 30px, buscador de 24px, fichas y diálogos rectos, sin sombras.
 
-## Firma
-Cada contacto tiene una "tabla pintada" SVG generada a partir de su nombre (6 paletas × 4 patrones). Las tarjetas se reacomodan con View Transitions. La chiva ilustra carga, error y vacío.
-
-## Accesibilidad
-Foco visible, `<dialog>` nativo, etiquetas en todos los controles, `prefers-reduced-motion`.
+## Movimiento
+Curvas ease-out propias, menos de 320ms, presión 0.97 en botones, hover solo con puntero real, `prefers-reduced-motion`.

@@ -20,7 +20,7 @@ export function ContactsPage() {
   const [query, setQuery] = useState('');
   const [group, setGroup] = useState('Todos');
   const [sort, setSort] = useState('az');
-  const [view, setView] = useState('lista');
+  const [view, setView] = useState('tarjetas');
   const [dialog, setDialog] = useState(null); // { type: 'form' | 'detail' | 'delete', ... }
   const [toast, setToast] = useState(null);
   const [highlightId, setHighlightId] = useState(null);

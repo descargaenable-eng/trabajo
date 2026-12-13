@@ -10,7 +10,7 @@ export function LoadingState() {
         <LoaderCircle size={18} className="spin" aria-hidden="true" />
         Cargando tus contactos…
       </p>
-      <ul className="rows" aria-hidden="true">
+      <ul className="grid" aria-hidden="true">
         {Array.from({ length: 6 }, (_, i) => (
           <li key={i} className="skeleton">
             <span />

@@ -21,4 +21,4 @@ Cargando, error con reintento, vacío (sin contactos y sin resultados), datos ca
 React + Vite. Consumo asíncrono con async/await sobre un JSON servido. Responsive y semántico. Sin backend.
 
 ## Carácter deseado
-"Lo más insano": visualmente memorable, con mucho estilo y movimiento, sin perder claridad.
+Sobrio y con impacto: monocromo, titulares grandes, sin perder claridad.

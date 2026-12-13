@@ -64,7 +64,7 @@ export function ContactDetail({ contact, onClose, onEdit, onDelete }) {
           <button className="btn btn--ghost" onClick={() => onEdit(contact)}>
             <Pencil size={17} /> Editar
           </button>
-          <button className="btn btn--danger" onClick={() => onDelete(contact)}>
+          <button className="btn btn--ghost" onClick={() => onDelete(contact)}>
             <Trash2 size={17} /> Eliminar
           </button>
         </div>
