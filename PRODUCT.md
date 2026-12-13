@@ -1,6 +1,6 @@
 # PRODUCT.md
 
-> Supuestos inferidos del enunciado de la habilitación y del pedido del usuario ("avísame cuando termines").
+> Alcance del proyecto según el enunciado de la habilitación.
 
 ## Qué es
 Agenda de contactos web con CRUD simulado (tema 3 de la habilitación de Desarrollo de Aplicaciones Web, docente José Janer Barbosa León).
