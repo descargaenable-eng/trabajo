@@ -1,9 +1,9 @@
-# Publica el sitio en GitHub Pages al hacer push a main.
+# Publica el sitio en GitHub Pages al hacer push a gh-pages.
 # En GitHub: Settings > Pages > Source = "GitHub Actions".
 name: Desplegar en GitHub Pages
 on:
   push:
-    branches: [main]
+    branches: [gh-pages]
 permissions:
   contents: read
   pages: write
