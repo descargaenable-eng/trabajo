@@ -2,7 +2,6 @@ import { useState } from 'react';
 import { X } from 'lucide-react';
 import { cleanContact, GROUPS, MAX_NOTES, validateContact } from '../utils/validation';
 import { Dialog } from './Dialog';
-import { Panel } from './Panel';
 
 const EMPTY = { name: '', phone: '', email: '', group: 'Amigos', role: '', city: '', notes: '', favorite: false };
 
@@ -61,12 +60,9 @@ export function ContactForm({ contact, contacts, onSave, onClose }) {
 
   return (
     <Dialog onClose={onClose} labelledBy="form-title">
-      <div className="dialog__art">
-        <Panel name={values.name || 'Nuevo'} />
-        <button type="button" className="icon-btn dialog__close" onClick={onClose} aria-label="Cerrar">
-          <X size={18} />
-        </button>
-      </div>
+      <button type="button" className="icon-btn dialog__close" onClick={onClose} aria-label="Cerrar">
+        <X size={18} />
+      </button>
       <form className="form" onSubmit={submit} noValidate>
         <h2 id="form-title">{contact ? 'Editar contacto' : 'Nuevo contacto'}</h2>
         {field('name', 'Nombre completo', { 'data-autofocus': true, autoComplete: 'off', maxLength: 60 })}

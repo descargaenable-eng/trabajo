@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { filterContacts, sortContacts, groupByLetter, whatsappUrl, toVCard } from '../src/utils/contacts.js';
 import { validateContact } from '../src/utils/validation.js';
-import { panelFor } from '../src/utils/panel.js';
+import { toneFor } from '../src/utils/avatar.js';
 import { createContactService, STORAGE_KEY } from '../src/services/contactService.js';
 
 const list = [
@@ -47,10 +47,10 @@ test('valida campos obligatorios y teléfonos repetidos', () => {
   assert.deepEqual(validateContact({ ...valid, phone: '3100000001' }, list, '1'), {});
 });
 
-test('enlaces, vCard y dibujo estable', () => {
+test('enlaces, vCard y color estable', () => {
   assert.equal(whatsappUrl('310 000 0001'), 'https://wa.me/573100000001');
   assert.ok(toVCard({ name: 'A;B', phone: '1' }).includes(String.raw`FN:A\;B`));
-  assert.deepEqual(panelFor('Ana'), panelFor('Ana'));
+  assert.equal(toneFor('Ana'), toneFor('Ana'));
 });
 
 test('CRUD completo sobre el servicio', async () => {

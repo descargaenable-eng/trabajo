@@ -2,7 +2,7 @@ import { Download, Mail, MessageCircle, Pencil, Phone, Trash2, X } from 'lucide-
 import { toVCard, whatsappUrl } from '../utils/contacts';
 import { onlyDigits } from '../utils/validation';
 import { Dialog } from './Dialog';
-import { Panel } from './Panel';
+import { Avatar } from './Avatar';
 
 function downloadVCard(contact) {
   const url = URL.createObjectURL(new Blob([toVCard(contact)], { type: 'text/vcard' }));
@@ -22,14 +22,14 @@ export function ContactDetail({ contact, onClose, onEdit, onDelete }) {
 
   return (
     <Dialog onClose={onClose} labelledBy="detail-title" className="dialog--drawer">
-      <div className="dialog__art dialog__art--tall">
-        <Panel name={name} />
-        <button className="icon-btn dialog__close" onClick={onClose} aria-label="Cerrar">
-          <X size={18} />
-        </button>
-      </div>
+      <button className="icon-btn dialog__close" onClick={onClose} aria-label="Cerrar">
+        <X size={18} />
+      </button>
       <div className="detail">
-        <h2 id="detail-title">{name}</h2>
+        <div className="detail__head">
+          <Avatar name={name} large />
+          <h2 id="detail-title">{name}</h2>
+        </div>
         <p>
           <span className={`tag tag--${group}`}>{group}</span> {role}
         </p>
@@ -38,7 +38,7 @@ export function ContactDetail({ contact, onClose, onEdit, onDelete }) {
           <a className="btn btn--primary" href={`tel:${onlyDigits(phone)}`}>
             <Phone size={17} /> Llamar
           </a>
-          <a className="btn btn--green" href={whatsappUrl(phone)} target="_blank" rel="noreferrer">
+          <a className="btn btn--ghost" href={whatsappUrl(phone)} target="_blank" rel="noreferrer">
             <MessageCircle size={17} /> WhatsApp
           </a>
           {email && (

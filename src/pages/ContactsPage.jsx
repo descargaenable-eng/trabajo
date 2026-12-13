@@ -20,7 +20,7 @@ export function ContactsPage() {
   const [query, setQuery] = useState('');
   const [group, setGroup] = useState('Todos');
   const [sort, setSort] = useState('az');
-  const [view, setView] = useState('tarjetas');
+  const [view, setView] = useState('lista');
   const [dialog, setDialog] = useState(null); // { type: 'form' | 'detail' | 'delete', ... }
   const [toast, setToast] = useState(null);
   const [highlightId, setHighlightId] = useState(null);
@@ -103,15 +103,15 @@ export function ContactsPage() {
       </Sidebar>
 
       <main>
-        <header className="hero">
-          <h1>{group === 'Todos' ? 'Tu gente' : group}</h1>
-          <p aria-live="polite">{ready ? `${visible.length} de ${contacts.length} contactos` : 'Agenda de contactos'}</p>
+        <header className="page-head">
+          <h1>{group === 'Todos' ? 'Contactos' : group}</h1>
+          <p aria-live="polite">{ready ? `${visible.length} de ${contacts.length} contactos` : 'Agenda personal'}</p>
         </header>
 
         {status === 'loading' && <LoadingState />}
 
         {status === 'error' && (
-          <Message role="alert" mood="broken" title="La chiva se varó" text={error}>
+          <Message role="alert" kind="error" title="No se pudieron cargar los contactos" text={error}>
             <button className="btn btn--primary" onClick={reload}>
               Reintentar
             </button>
@@ -124,7 +124,7 @@ export function ContactsPage() {
         )}
 
         {ready && contacts.length === 0 && (
-          <Message mood="empty" title="Aquí no va nadie todavía" text="Agrega tu primer contacto para empezar la agenda.">
+          <Message title="Aún no hay contactos" text="Agrega tu primer contacto para empezar la agenda.">
             <button className="btn btn--primary" onClick={() => setDialog({ type: 'form' })}>
               Crear contacto
             </button>
@@ -139,8 +139,8 @@ export function ContactsPage() {
             <Toolbar query={query} onQuery={setQuery} sort={sort} onSort={setSort} view={view} onView={setView} searchRef={searchRef} />
             {visible.length === 0 ? (
               <Message
-                mood="empty"
-                title="Nadie con esa búsqueda"
+                kind="search"
+                title="Sin resultados"
                 text={query ? `No encontramos “${query}” en ${group}.` : `Todavía no hay contactos en ${group}.`}
               >
                 <button

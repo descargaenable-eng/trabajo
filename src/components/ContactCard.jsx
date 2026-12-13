@@ -1,19 +1,14 @@
 import { Mail, MessageCircle, Pencil, Phone, Star, Trash2 } from 'lucide-react';
-import { initials, whatsappUrl } from '../utils/contacts';
+import { whatsappUrl } from '../utils/contacts';
 import { onlyDigits } from '../utils/validation';
-import { Panel } from './Panel';
+import { Avatar } from './Avatar';
 
 export function ContactCard({ contact, highlighted, onOpen, onEdit, onDelete, onFavorite }) {
   const { id, name, phone, email, group, role, favorite } = contact;
 
   return (
     <li className={`card ${highlighted ? 'card--new' : ''}`} style={{ viewTransitionName: `c-${id}` }}>
-      <div className="card__art">
-        <Panel name={name} />
-      </div>
-      <span className="card__initials" aria-hidden="true">
-        {initials(name)}
-      </span>
+      <Avatar name={name} />
       <button
         className={`icon-btn card__star ${favorite ? 'is-on' : ''}`}
         onClick={() => onFavorite(contact)}

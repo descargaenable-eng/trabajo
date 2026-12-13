@@ -14,14 +14,11 @@ export function Sidebar({ counts, active, onSelect, onCreate, disabled, children
   return (
     <aside className="sidebar">
       <p className="brand">
-        <svg viewBox="0 0 32 32" aria-hidden="true">
-          <path d="M16 1 31 16 16 31 1 16Z" fill="#ffc31f" />
-          <circle cx="16" cy="16" r="7" fill="#e83f2a" />
-        </svg>
+        <BookUser size={22} aria-hidden="true" />
         Parche
       </p>
 
-      <button className="btn btn--sun sidebar__new" onClick={onCreate} disabled={disabled}>
+      <button className="btn btn--primary sidebar__new" onClick={onCreate} disabled={disabled}>
         <Plus size={20} /> <span>Nuevo contacto</span>
       </button>
 
