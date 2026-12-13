@@ -69,7 +69,7 @@ export function ContactForm({ contact, contacts, onSave, onClose }) {
       </div>
       <form className="form" onSubmit={submit} noValidate>
         <h2 id="form-title">{contact ? 'Editar contacto' : 'Nuevo contacto'}</h2>
-        {field('name', 'Nombre completo', { autoFocus: true, autoComplete: 'off', maxLength: 60 })}
+        {field('name', 'Nombre completo', { 'data-autofocus': true, autoComplete: 'off', maxLength: 60 })}
         <div className="form__two">
           {field('phone', 'Teléfono', { type: 'tel', inputMode: 'tel', maxLength: 20 })}
           {field('email', 'Correo (opcional)', { type: 'email', maxLength: 80 })}

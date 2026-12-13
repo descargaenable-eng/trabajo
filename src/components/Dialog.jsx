@@ -8,6 +8,8 @@ export function Dialog({ onClose, className = '', labelledBy, children }) {
     const dialog = ref.current;
     const opener = document.activeElement;
     dialog.showModal();
+    // autoFocus de React corre antes de abrir el diálogo, por eso se enfoca aquí.
+    dialog.querySelector('[data-autofocus]')?.focus();
     return () => {
       dialog.close();
       opener?.focus?.();

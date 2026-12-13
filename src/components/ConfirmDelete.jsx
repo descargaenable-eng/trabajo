@@ -27,7 +27,7 @@ export function ConfirmDelete({ contact, onConfirm, onClose }) {
           </p>
         )}
         <div className="dialog__actions">
-          <button className="btn btn--ghost" onClick={onClose} autoFocus>
+          <button className="btn btn--ghost" onClick={onClose} data-autofocus>
             Cancelar
           </button>
           <button className="btn btn--danger" onClick={confirm} disabled={deleting}>
