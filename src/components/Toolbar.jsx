@@ -10,7 +10,7 @@ export function Toolbar({ query, onQuery, sort, onSort, view, onView, searchRef 
           type="search"
           value={query}
           onChange={(event) => onQuery(event.target.value)}
-          placeholder="Buscar por nombre, teléfono, ciudad…"
+          placeholder="Nombre, teléfono, ciudad…"
           aria-label="Buscar contactos"
         />
         <kbd aria-hidden="true">/</kbd>

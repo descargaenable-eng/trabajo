@@ -112,6 +112,7 @@ kbd { font: 700 0.75rem/1 var(--display); padding: 4px 8px; border-radius: 6px; 
 .segmented button[aria-pressed='true'] { background: var(--cobalt); color: #fff; }
 
 /* ---------- Tarjetas ---------- */
+main > .grid { margin-top: 8px; }
 .letter { margin-top: 18px; }
 .letter__title { font-size: 1.9rem; color: var(--cobalt); margin-bottom: 10px; }
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 268px), 1fr)); gap: 18px; }

@@ -32,7 +32,7 @@ export function Sidebar({ counts, active, onSelect, onCreate, disabled, children
               <button onClick={() => onSelect(group)} aria-current={active === group ? 'true' : undefined}>
                 <Icon size={18} />
                 {group}
-                <span className="count">{counts[group] ?? 0}</span>
+                <span className="count">{disabled ? '–' : counts[group]}</span>
               </button>
             </li>
           ))}
